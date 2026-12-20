@@ -1,6 +1,6 @@
 # Solar Pro 4 보고서 생성 프롬프트
 
-아래 지침에 따라 `report/report.md`와 `report/report.docx`를 작성한다. 보고서 제목, 표지 정보, 목차, 번호 장·절 구성은 `C:\Users\DS\organic-synthesis-project-public\report`의 한국어 제출 보고서 형식을 따른다. 내용은 이 프로젝트 폴더의 실제 근거만 사용한다.
+아래 지침에 따라 `report/report.md`와 `report/report.docx`를 작성한다. 보고서 제목, 표지 정보, 목차, 번호 장·절 구성은 `the supplied Korean report-format reference`의 한국어 제출 보고서 형식을 따른다. 내용은 이 프로젝트 폴더의 실제 근거만 사용한다.
 
 ## 근거 확인 순서
 
@@ -8,7 +8,7 @@
 2. RDKit으로 SMILES 파싱, canonical SMILES, 분자식, 분자량을 계산하고, 기준 이부프로펜 구조 `CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O`와 대조한다. 이름과 구조가 다르면 그 불일치를 보고서 요약과 1장 첫 부분에 명시한다. 불일치 입력으로 실행한 결과를 이부프로펜 결과라고 부르지 않는다.
 3. 실행 상태는 `results/ibuprofen/raw/program_run_status.json` 및 `program_status.json`을 우선하고, 각 모델 원시 파일과 `askcos_local_run_status.json`을 대조한다. 파일 존재만으로 실행 성공을 추정하지 않는다.
 4. CSV placeholder, null, 누락 파일, 오류 응답은 결과값이 아니다. 빈 값이나 확인되지 않은 용매·시약·촉매·온도·시간·수율을 채워 넣지 않는다.
-5. DRFP 회귀 모델 검색은 `C:\Users\DS` 전체(사용자 conda/venv 및 프로젝트 밖 경로 포함)를 대상으로 `.pkl`, `.pickle`, `.joblib`, `.ubj`, `.model`, XGBoost `.json` 파일을 읽기 전용으로 찾는다. 경로·크기·수정 시각·파일 역할을 기록하고, 학습 데이터·매핑 pickle을 모델로 오인하지 않는다.
+5. DRFP 회귀 모델 검색은 project-local files and explicitly supplied model inputs 전체(사용자 conda/venv 및 프로젝트 밖 경로 포함)를 대상으로 `.pkl`, `.pickle`, `.joblib`, `.ubj`, `.model`, XGBoost `.json` 파일을 읽기 전용으로 찾는다. 경로·크기·수정 시각·파일 역할을 기록하고, 학습 데이터·매핑 pickle을 모델로 오인하지 않는다.
 6. 발견한 모델은 기존 환경이나 시스템 Python에서 열지 않는다. 새 임시 venv에 필요한 패키지만 설치하고, 2048-bit 입력 길이·이진값·모델 feature 수를 확인한다. 예측 숫자가 생성돼도 체크포인트의 반응 범위와 입력 반응이 맞지 않으면 수율로 보고하지 않는다.
 
 ## 보고서 목차와 구성

@@ -1,0 +1,10 @@
+{
+  "pi": {
+    "status": "unavailable",
+    "reason": "Get-Command/where.exe and checked global npm package list found no Pi CLI; not installed/registered."
+  },
+  "feynman": {
+    "status": "unavailable",
+    "reason": "Get-Command feynman/feynman-cli and where.exe found no executable; not installed/registered."
+  }
+}

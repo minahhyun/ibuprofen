@@ -1,0 +1,1 @@
+현재 폴더에서 제공된 지침 파일을 찾지 못해 요청한 보고서를 작성하지 않았습니다. harness의 [SKILL.md](C:/Users/DS/Desktop/이부프로펜_유기합성_프로젝트/ai_synthesis_final_project_example/results/ibuprofen/bonus/harness_comparison/codex/SKILL.md)는 읽었지만, 요청한 `skill/synthesis-report/SOLAR_PRO4_PROMPT.md`는 현재 폴더나 확인 가능한 상위 프로젝트 파일 목록에 없었습니다. 지침에 따른 보고서 구성과 범위를 확인할 수 없어 `output.md`를 작성하지 않았습니다.

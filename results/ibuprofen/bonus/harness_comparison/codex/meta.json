@@ -1,0 +1,16 @@
+{
+  "cli": "codex-cli 0.179.0",
+  "model": "gpt-6-luna (CLI default; configured solar-pro4 was rejected as unsupported for ChatGPT account)",
+  "provider": "openai / ChatGPT account",
+  "exit_code": 0,
+  "result": "output.md contains refusal to write because source prompt path was not found from harness cwd",
+  "invocation_note": "Successful generation attempt did not produce a report. Earlier preflight calls were blocked before model generation (untrusted folder; unsupported solar-pro4).",
+  "raw_log": "raw_log.txt",
+  "output": "output.md",
+  "skill_copy": "SKILL.md",
+  "output_bytes": 568,
+  "raw_log_bytes": 91746,
+  "skill_sha256": "0c5d0042d4781b7367b04a90a7365e8f4511ef02944dd99851de0bafb2dac0b3",
+  "prompt_sha256": "faf0d771170f8c6edfb1294481a8fecf2a72c2562f544d2c0ba5133161d761ce",
+  "successful_report_generation": false
+}

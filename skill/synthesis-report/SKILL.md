@@ -10,7 +10,7 @@ description: 이부프로펜 합성 경로·조건·수율 모델 실행 결과�
 - 실행 결과: `results/ibuprofen/`
 - 보고서: `report/report.md`, `report/report.docx`, `report/figures/`
 - Solar Pro 4 재생성 프롬프트: `skill/synthesis-report/SOLAR_PRO4_PROMPT.md`
-- 참고 보고서 형식: `C:\Users\DS\organic-synthesis-project-public\report`
+- 참고 보고서 형식: `the supplied Korean report-format reference`
 
 ## 필수 절차
 
@@ -26,7 +26,7 @@ description: 이부프로펜 합성 경로·조건·수율 모델 실행 결과�
 
 현재 `results/ibuprofen/input.json`은 이름을 이부프로펜으로 지정했지만 SMILES는 `CC(C)Cc1ccccc1C(C)C(O)C(=O)O`이며 분자식 C14H20O3, 분자량 약 236.31 g/mol이다. 기준 이부프로펜은 C13H18O2, 약 206.28 g/mol이다. 따라서 입력 SMILES를 먼저 교정한 뒤 모델을 재실행하기 전까지 실행 결과를 이부프로펜 성능으로 해석하지 않는다.
 
-현재 저장된 실행 상태의 핵심 사실: AiZynthFinder 258개 경로/0개 해결(해당 입력 구조); SynthEx 오프라인 데모; ASKCOS 원격 429 및 localhost:9100 연결 거부; Parrot top-15 출력은 경로와 연결 확인되지 않음; RXN Yield 미실행. 추가 읽기 전용 검색에서 `C:\Users\DS\Desktop\drfp\models\buchwald-hartwig-xgb-model.json` 회귀 모델을 찾았고 별도 임시 venv에서 2048-bit 지문과 로드를 검증했다. 시험 반응은 Buchwald–Hartwig 범위가 아니므로 원시 출력은 수율 적용 불가다. 과거 저장 지문과 새 인코딩 사이 불일치도 기록돼 있다. MOPAC 표는 placeholder다. 보고서 작성 시 이 문단보다 최신 상태 파일과 원시 결과를 우선한다.
+현재 저장된 실행 상태의 핵심 사실: AiZynthFinder 258개 경로/0개 해결(해당 입력 구조); SynthEx 오프라인 데모; ASKCOS 원격 429 및 localhost:9100 연결 거부; Parrot top-15 출력은 경로와 연결 확인되지 않음; RXN Yield 미실행. 추가 읽기 전용 검색에서 the Buchwald?Hartwig model from a separate local environment 회귀 모델을 찾았고 별도 임시 venv에서 2048-bit 지문과 로드를 검증했다. 시험 반응은 Buchwald–Hartwig 범위가 아니므로 원시 출력은 수율 적용 불가다. 과거 저장 지문과 새 인코딩 사이 불일치도 기록돼 있다. MOPAC 표는 placeholder다. 보고서 작성 시 이 문단보다 최신 상태 파일과 원시 결과를 우선한다.
 
 ## 도구 역할 및 해석
 

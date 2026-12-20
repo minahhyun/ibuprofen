@@ -1,0 +1,34 @@
+{
+  "check_date_local": "2026-12-21",
+  "docker_precheck": {
+    "buildx_history_active_builds": 0,
+    "running_containers": 0,
+    "docker_desktop_background_processes_present": true,
+    "decision": "proceed_with_lightweight_read_only_checks"
+  },
+  "opencode": {
+    "command_path": "C:\\Users\\DS\\AppData\\Roaming\\npm\\opencode.cmd",
+    "additional_shims": [
+      "C:\\Users\\DS\\AppData\\Roaming\\npm\\opencode.ps1",
+      "C:\\Users\\DS\\AppData\\Roaming\\npm\\opencode"
+    ],
+    "version": "2.3.0",
+    "version_check_passed": true
+  },
+  "pi": {
+    "command_found": false,
+    "alias_found": false,
+    "npm_global_package_found": false,
+    "checked_user_install_roots": true,
+    "version": null,
+    "install_required_for_comparison": true
+  },
+  "same_prompt_comparison": {
+    "status": "not_run",
+    "reason": "Pi CLI unavailable",
+    "model_or_api_calls_made": false,
+    "api_cost": 0
+  },
+  "recommended_official_windows_install": "powershell -c \"irm https://pi.dev/install.ps1 | iex\"",
+  "recommended_official_npm_install": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent"
+}
